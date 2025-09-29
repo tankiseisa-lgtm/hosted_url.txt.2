@@ -1,0 +1,117 @@
+@keyframes move-right{
+	0%{transform: translateX( -100%);}
+	100%{transform: translateX( 100vw);}
+ }
+
+@keyframes zoom-in{
+	from{transform: scale(0);}
+	to{transform: scale(1.0);}
+ }
+
+.headings{
+	font-size: 50px;
+	color: #4B3629;
+	animation: move-right 15s linear infinite;
+	position: relative;
+ }
+
+
+.content {
+	color: black;
+	font-size: 25px;
+ }
+
+.hero {
+	text-align: center;
+	background: blue;
+	padding: 10px;
+}
+
+ .navbar{
+ 	background-color: green;
+ 	padding: 10px 0;
+ }
+
+ .navbar ul{
+ 	display: flex;
+ 	justify-content: center;
+ 	list-style: center;
+ 	margin: 0;
+ 	padding: 0;
+ }
+
+.navbar li{
+	margin: 0 20px;
+}
+
+.navbar a{
+	color: white;
+	font-weight: bold;
+	padding: 8px 12px;
+}
+
+/*2nd page*/
+.container {
+	display: grid;
+	grid-template-columns: auto auto auto;
+    background-color: black;
+    padding: 10px;
+}
+
+.container > div {
+	background-color: royalblue;
+	border: 2px solid black;
+	padding: 10px;
+	font-size: 20px;
+	text-align: center;
+}
+
+/*PAGE4*/
+.headings2{
+	color: brown;
+	animation: zoom-in 10s ease-in-out infinite;
+}
+.h2{
+	text-align: center;
+	text-decoration: underline;
+}
+.image{
+	width: 60%;
+	max-height: 270px;
+	margin-top: 20px;
+}
+
+/*pagefive*/
+.body {
+	background: #fff8dc;
+	padding: 20px;
+	font-family: sans-serif;
+}
+
+.form {
+	background: royalblue;
+	padding: 20px;
+	border: 1px solid black;
+	text-align: center;
+
+}
+
+.input{
+	width: 100%;
+	margin-bottom: 10px;
+	padding: 10px;
+	border: 1px solid black;
+	
+}
+
+.button {
+	width: 15%;
+	padding: 10px;
+	background: blue;
+	color: white;
+	cursor: pointer;
+}
+ 
+.button:hover {
+background: green;
+}
